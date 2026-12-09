@@ -6,7 +6,7 @@ ClipStocker（クリップストッカー）は、コピーした内容を自動
 
 [English](#english)
 
-![コピーしたテキストも画像も、まとめて履歴に保存。サムネイルをクリックすれば大きく表示して確認できます](docs/images/ja-history.png)
+![コピーしたテキストも画像も、まとめて履歴に保存。マウスを乗せれば大きく表示して確認できます](docs/images/ja-history.png)
 
 ## ダウンロード
 
@@ -20,9 +20,9 @@ ClipStocker（クリップストッカー）は、コピーした内容を自動
 
 - **テキストも画像も自動で保存** — スクリーンショットなどの画像も、コピーするだけで履歴に残ります
 - **Ctrl を 2 回押すだけで呼び出し** — マウスの位置に履歴が開きます。Ctrl+Alt+V など好きなキーの組み合わせも設定できます
-- **そのまま貼り付け** — クリックか Enter で、直前に使っていたアプリに貼り付けます
+- **クリック 1 回で貼り付け** — クリックか Enter で、直前に使っていたアプリに貼り付けます
 - **検索と絞り込み** — 文字で検索し、テキスト／画像で絞り込めます
-- **画像はサムネイルで確認** — クリック（または Ctrl+Space）で大きく表示
+- **マウスを乗せるだけでプレビュー** — 画像は大きく、テキストは改行を含めた全体を、一覧の横にすぐ表示します。↑↓キーで選んだ行もプレビューします
 - **ピン留め（定型文）** — よく使う文や画像は、履歴の件数の上限で消えません。見出しを付けてグループに分け、ドラッグで並べ替えられます
 - **あとから編集** — 本文の書き換え、見出しの追加、画像の差し替え
 - **ライト／ダークモード、日本語／英語に対応**
@@ -55,13 +55,14 @@ ClipStocker（クリップストッカー）は、コピーした内容を自動
 ダウンロードしたファイルが本物かどうかは、Releases に書いてある SHA-256 と比べて確かめられます。
 
 ```powershell
-Get-FileHash .\ClipStocker_1.0.1_x64.zip
+Get-FileHash .\ClipStocker_1.0.2_x64.zip
 ```
 
 ## 使い方
 
 - **Ctrl を素早く 2 回押す**か、**トレイアイコンを左クリック**すると、履歴が開きます。
 - 項目をクリック、または Enter で貼り付けます。Esc で閉じます。
+- 行にマウスを乗せるか、↑↓キーで選ぶと、横にプレビューが出ます（画像は大きく、テキストは全体）。Ctrl+Space でプレビューの表示／非表示を切り替えられます。
 - 項目の右端のピン（または Ctrl+P）でピン留め。上の「ピン留め」タブで、ピン留めした項目だけを表示します。
 - F2 で編集、Del で削除。履歴の画面で **F1** を押すと、キー操作の一覧が出ます。
 - **トレイアイコンを右クリック**するとメニューが出ます。
@@ -132,7 +133,7 @@ Copyright (c) 2026 Keyaki Software. All rights reserved.
 
 ClipStocker saves everything you copy, so you can paste it again whenever you need it. Press Ctrl twice to open your history and pick an item: it is pasted straight into the app you were using. Pin the text and images you use often and organize them into groups.
 
-![Text and images, all in one history. Click a thumbnail to see a larger preview](docs/images/en-history.png)
+![Text and images, all in one history. Hover over an item to see a larger preview](docs/images/en-history.png)
 
 ### Download
 
@@ -142,9 +143,9 @@ ClipStocker saves everything you copy, so you can paste it again whenever you ne
 
 - Text and images (such as screenshots) are saved to your history automatically when you copy them
 - Press Ctrl twice quickly to open the history at the mouse pointer, or set your own key combination (such as Ctrl+Alt+V)
-- Click an item or press Enter to paste it into the app you were using
+- A single click (or Enter) pastes an item into the app you were using
 - Search the text, and filter by text or images
-- Image thumbnails, with a larger preview on click (or Ctrl+Space)
+- Hover over a row, or select it with the arrow keys, to preview it right away: images in a larger size, text in full with its line breaks
 - Pin your go-to snippets: pinned items are never removed by the history limit. Give them a title, sort them into groups and drag to reorder
 - Edit items later: rewrite text, add a title or replace an image
 - Light and dark mode; English and Japanese
@@ -166,7 +167,7 @@ If Windows SmartScreen says "Windows protected your PC", choose "More info" → 
 
 ### Use
 
-Press Ctrl twice or left-click the icon to open the history. Click an item or press Enter to paste it; Esc closes the window. Ctrl+P pins an item, F2 edits it and Del deletes it; press F1 in the history window for all the keys. Right-click the icon for the menu: open history or pinned items, pause monitoring, settings, help, exit.
+Press Ctrl twice or left-click the icon to open the history. Click an item or press Enter to paste it; Esc closes the window. Hover over a row or select it with ↑↓ to preview it; Ctrl+Space shows or hides the preview. Ctrl+P pins an item, F2 edits it and Del deletes it; press F1 in the history window for all the keys. Right-click the icon for the menu: open history or pinned items, pause monitoring, settings, help, exit.
 
 History and settings are kept in `%LOCALAPPDATA%\Keyaki Software\ClipStocker` (Settings → Data → open the folder).
 
