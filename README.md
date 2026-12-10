@@ -1,8 +1,10 @@
-# ClipStocker
+# ClipStocker — 画像も残せるクリップボード履歴ツール（Windows 10 / 11・無料）
 
 **コピーしたテキストも画像も、まとめて履歴に。**
 
-ClipStocker（クリップストッカー）は、コピーした内容を自動で保存して、あとから何度でも貼り付けられるクリップボード履歴ツールです。Ctrl キーを 2 回押すだけで履歴が開き、選んだ項目を直前に使っていたアプリにそのまま貼り付けます。よく使う定型文や画像はピン留めして、グループで整理できます。
+ClipStocker（クリップストッカー）は、コピーした内容を自動で保存して、あとから何度でも貼り付けられる Windows 用のクリップボード履歴ツール（コピペ履歴ツール）です。Ctrl キーを 2 回押すだけで履歴が開き、クリック 1 回で、直前に使っていたアプリにそのまま貼り付けます。よく使う定型文や画像はピン留めして、グループで整理できます。
+
+Windows 標準のクリップボード履歴（Win+V）は 25 件までですが、ClipStocker は初期設定で 5,000 件まで残せます（設定で変更できます）。スクリーンショットなどの画像も、テキストと同じ一覧に残ります。無料・広告なしで、インターネットには接続しません。
 
 [English](#english)
 
@@ -107,6 +109,23 @@ ClipStocker は**インターネットに接続しません**。コピーした�
 
 メニューから選んだときに限り、Ko-fi のページ、Microsoft Store、メールソフトを開きます。
 
+## よくある質問
+
+**Windows のクリップボード履歴（Win+V）と何が違いますか？**
+Win+V の履歴は 25 件までで、パソコンを再起動すると（ピン留め以外は）消えます。ClipStocker は初期設定で 5,000 件まで残し、再起動しても消えません。画像もテキストと同じ一覧で探せます。
+
+**コピーした画像（スクリーンショット）も残せますか？**
+はい。Win+Shift+S などで撮ったスクリーンショットや、ほかのアプリでコピーした画像も履歴に残ります。マウスを乗せると大きく表示して確認できます。
+
+**定型文（よく使う文章）を登録できますか？**
+はい。履歴の項目をピン留めするか、ピン留めの画面の「＋」で新しく作れます。見出しを付けて「挨拶」「住所」などのグループに分けられます。
+
+**パスワードもコピー履歴に残ってしまいませんか？**
+パスワード管理アプリ（KeePass、1Password、Bitwarden など）からのコピーは保存しません。保存しないアプリは設定で追加できます。
+
+**インストールは必要ですか？**
+zip を展開するだけで使えます（インストーラーはありません）。.NET などを別に入れる必要もありません。
+
 ## 不具合の報告・お問い合わせ
 
 - [Issues](https://github.com/KeyakiSoftware/ClipStocker-Win32/issues) にお寄せください。Windows のバージョン、ClipStocker のバージョン（ヘルプ →「バージョン情報」）、起きたこと・再現手順を書いていただけると助かります。
@@ -129,9 +148,11 @@ Copyright (c) 2026 Keyaki Software. All rights reserved.
 
 ## English
 
-**Text and images, all in one clipboard history.**
+**A free clipboard history manager for Windows 10 / 11 that keeps text and images.**
 
-ClipStocker saves everything you copy, so you can paste it again whenever you need it. Press Ctrl twice to open your history and pick an item: it is pasted straight into the app you were using. Pin the text and images you use often and organize them into groups.
+ClipStocker saves everything you copy, so you can paste it again whenever you need it. Press Ctrl twice to open your history and click an item: it is pasted straight into the app you were using. Pin the text and images you use often and organize them into groups.
+
+The built-in Windows clipboard history (Win+V) keeps only 25 items; ClipStocker keeps up to 5,000 by default (you can change this), including screenshots and other images. Free, no ads, and it never connects to the internet.
 
 ![Text and images, all in one history. Hover over an item to see a larger preview](docs/images/en-history.png)
 
