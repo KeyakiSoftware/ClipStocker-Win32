@@ -12,10 +12,19 @@ Windows 標準のクリップボード履歴（Win+V）は 25 件までですが
 
 ## ダウンロード
 
+### Microsoft Store 版（おすすめ）
+
+<a href="https://apps.microsoft.com/detail/9N3JWS1T5QLS?hl=ja-jp&gl=JP&ocid=pdpshare"><img src="https://get.microsoft.com/images/ja%20dark.svg" alt="Microsoft Store から入手" width="200"></a>
+
+- 無料です。インストールも更新も自動で、署名の警告は出ません。
+- 「管理者として実行」の設定は使えません。必要な場合は、下の zip 版をお使いください。
+
+### zip 版（インストール不要）
+
 **[最新版をダウンロード（Releases）](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases/latest)** — `ClipStocker_<バージョン>_x64.zip`
 
 - 無料です。広告もありません。インストーラーはありません（zip を展開して使います）。
-- Microsoft Store 版も準備中です。公開したらここでお知らせします。
+- 「管理者として実行」の設定を使うと、管理者として実行しているアプリにも自動で貼り付けられます。
 - このリポジトリは実行ファイルの配布用です。ソースコードは公開していません。
 
 ## 主な機能
@@ -39,7 +48,9 @@ Windows 標準のクリップボード履歴（Win+V）は 25 件までですが
 - Windows 10 バージョン 2004 以降、Windows 11（x64。ARM64 版は用意していません）
 - .NET などのランタイムを別途入れる必要はありません（zip に含まれています）
 
-## インストール
+## インストール（zip 版）
+
+Microsoft Store 版は、[ストアのページ](https://apps.microsoft.com/detail/9N3JWS1T5QLS?hl=ja-jp&gl=JP)からインストールするだけです。以下は zip 版の手順です。
 
 1. [Releases](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases/latest) から zip をダウンロードします。
 2. **zip を展開する前に**、zip を右クリック →「プロパティ」→ 下の「セキュリティ: 許可する」にチェック → OK。
@@ -52,7 +63,7 @@ Windows 標準のクリップボード履歴（Win+V）は 25 件までですが
 
 > **「Windows によって PC が保護されました」と表示されたら**
 > 署名のないアプリに対する Windows SmartScreen の警告です。「詳細情報」→「実行」で起動できます。
-> Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名のないアプリは起動できません。Microsoft Store 版の公開をお待ちください。
+> Windows 11 の「スマート アプリ コントロール」がオンの PC では、署名のないアプリは起動できません。[Microsoft Store 版](https://apps.microsoft.com/detail/9N3JWS1T5QLS?hl=ja-jp&gl=JP)をお使いください。
 
 ダウンロードしたファイルが本物かどうかは、Releases に書いてある SHA-256 と比べて確かめられます。
 
@@ -80,17 +91,21 @@ Get-FileHash .\ClipStocker_1.0.2_x64.zip
 
 ## ご注意
 
-- **管理者として実行しているアプリ**（タスクマネージャーや管理者のコマンドプロンプトなど）には、Windows の仕様で自動では貼り付けられません。クリップボードには入るので Ctrl+V で貼り付けてください。いつも使う場合は、設定の「管理者として実行」で「ClipStocker を管理者として実行する」をオンにします（起動のたびに Windows の確認画面が出ます）。
+- **管理者として実行しているアプリ**（タスクマネージャーや管理者のコマンドプロンプトなど）には、Windows の仕様で自動では貼り付けられません。クリップボードには入るので Ctrl+V で貼り付けてください。いつも使う場合は、設定の「管理者として実行」で「ClipStocker を管理者として実行する」をオンにします（zip 版のみ。起動のたびに Windows の確認画面が出ます）。
 - トレイのメニューの「ヘルプ」にある「Microsoft Store で評価」「更新を確認（Microsoft Store）」は Store 版向けの項目です。zip 版の更新は下の「アップデート」をご覧ください。
-- Microsoft Store 版を公開したあとは、zip 版と Store 版のどちらか一方だけをお使いください。
+- zip 版と Microsoft Store 版のどちらか一方だけをお使いください。
 
 ## アップデート
 
-自動更新はありません。新しいバージョンは [Releases](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases) で公開します（右上の「Watch」→「Custom」→「Releases」で通知を受け取れます）。
+Microsoft Store 版は自動で更新されます。
+
+zip 版に自動更新はありません。新しいバージョンは [Releases](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases) で公開します（右上の「Watch」→「Custom」→「Releases」で通知を受け取れます）。
 
 更新するときは、トレイのメニューから「終了」し、フォルダーの中身を新しいものに置き換えてから起動してください。履歴・ピン留め・設定はそのまま引き継がれます。
 
 ## アンインストール
+
+Microsoft Store 版は、Windows の「設定」→「アプリ」→「インストールされているアプリ」から削除します。zip 版は次の手順です。
 
 1. 設定で「Windows の起動時に ClipStocker を起動する」をオフにしてから、トレイのメニューで「終了」します。
 2. `ClipStocker` フォルダーを削除します。
@@ -158,7 +173,13 @@ The built-in Windows clipboard history (Win+V) keeps only 25 items; ClipStocker 
 
 ### Download
 
-**[Latest release](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases/latest)** — `ClipStocker_<version>_x64.zip`. Free, no ads, no installer. A Microsoft Store version is coming. This repository hosts the executables only; the source code is not public.
+**Microsoft Store (recommended)** — installs and updates automatically:
+
+<a href="https://apps.microsoft.com/detail/9N3JWS1T5QLS"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
+
+**Zip version** — [latest release](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases/latest), `ClipStocker_<version>_x64.zip`. Free, no ads, no installer. Choose this one if you need the "Run as administrator" setting, which the Store version does not have.
+
+This repository hosts the executables only; the source code is not public.
 
 ### Features
 
@@ -176,7 +197,7 @@ The built-in Windows clipboard history (Win+V) keeps only 25 items; ClipStocker 
 
 Windows 10 version 2004 or later, or Windows 11 (x64; there is no ARM64 build). No runtime to install: it is included in the zip.
 
-### Install
+### Install (zip version)
 
 1. Download the zip from [Releases](https://github.com/KeyakiSoftware/ClipStocker-Win32/releases/latest).
 2. Before extracting it, right-click the zip → Properties → tick "Unblock" → OK (the executables are not code-signed).
@@ -184,7 +205,7 @@ Windows 10 version 2004 or later, or Windows 11 (x64; there is no ARM64 build). 
 4. Start `ClipStocker.exe`. Its icon appears in the notification area, and a notification tells you how to open the history.
 5. To start it with Windows, right-click the icon → Settings... → General → turn on "Start ClipStocker when Windows starts" (off at first in the zip version).
 
-If Windows SmartScreen says "Windows protected your PC", choose "More info" → "Run anyway". With Smart App Control on (Windows 11), unsigned apps cannot run: please wait for the Microsoft Store version. You can check the download against the SHA-256 in the release notes with `Get-FileHash`.
+If Windows SmartScreen says "Windows protected your PC", choose "More info" → "Run anyway". With Smart App Control on (Windows 11), unsigned apps cannot run: please use the [Microsoft Store version](https://apps.microsoft.com/detail/9N3JWS1T5QLS). You can check the download against the SHA-256 in the release notes with `Get-FileHash`.
 
 ### Use
 
@@ -192,11 +213,11 @@ Press Ctrl twice or left-click the icon to open the history. Click an item or pr
 
 History and settings are kept in `%LOCALAPPDATA%\Keyaki Software\ClipStocker` (Settings → Data → open the folder).
 
-Notes: Windows does not let a normal app paste into apps running as administrator. The item is still on the clipboard, so press Ctrl+V; or turn on "Run as administrator" in Settings (Windows asks for confirmation each time ClipStocker starts). The "Rate on Microsoft Store" and "Check for updates (Microsoft Store)" items in the Help menu are meant for the Store version. Once the Store version is out, run only one of the two.
+Notes: Windows does not let a normal app paste into apps running as administrator. The item is still on the clipboard, so press Ctrl+V; or turn on "Run as administrator" in Settings (zip version only; Windows asks for confirmation each time ClipStocker starts). The "Rate on Microsoft Store" and "Check for updates (Microsoft Store)" items in the Help menu are meant for the Store version. Use either the zip version or the Store version, not both.
 
 ### Update / uninstall
 
-There are no automatic updates: watch this repository's releases. To update, exit ClipStocker from its menu, replace the folder's contents, and start it again; your history, pinned items and settings are kept. To uninstall, turn off "Start ClipStocker when Windows starts", exit, and delete the folder (and `%LOCALAPPDATA%\Keyaki Software\ClipStocker` to remove the history and settings).
+The Microsoft Store version updates automatically and is uninstalled from Windows Settings > Apps. For the zip version there are no automatic updates: watch this repository's releases. To update, exit ClipStocker from its menu, replace the folder's contents, and start it again; your history, pinned items and settings are kept. To uninstall, turn off "Start ClipStocker when Windows starts", exit, and delete the folder (and `%LOCALAPPDATA%\Keyaki Software\ClipStocker` to remove the history and settings).
 
 ### Privacy
 
